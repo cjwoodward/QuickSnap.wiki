@@ -1,4 +1,4 @@
-Welcome to the QuickSnap wiki!
+# Welcome to the QuickSnap wiki!
 
 ## My First Document
 blah blah blah
